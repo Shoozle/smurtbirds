@@ -40,7 +40,7 @@ const birddata = [
         imageCount: 2,
         date: `22/02/2026`,
         location: `Marshside`,
-        whatStatus: `updated`,
+        whatStatus: ``,
     },
     {
         name: `Little Owl`,
@@ -181,7 +181,7 @@ const birddata = [
         imageCount: 7,
         date: `02/05/2026`,
         location: `Tipton`,
-        whatStatus: `updated`,
+        whatStatus: ``,
     }, {
         name: `Curlew`,
         summary: `April 21st is World Curlew Day! A funny looking bird with a huge beak often seen on farms or coasts. Declining population though which is sad to hear.`,
@@ -350,7 +350,7 @@ const birddata = [
         imageCount: 10,
         date: `10/01/2026`,
         location: `Rimrose Valley Country Park`,
-        whatStatus: `updated`,
+        whatStatus: ``,
     },
     {
         name: `Kittiwake`,
@@ -401,7 +401,7 @@ const birddata = [
         imageCount: 4,
         date: `20/11/2026`,
         location: `Thurstaston`,
-        whatStatus: `updated`,
+        whatStatus: ``,
     }, {
         name: `Mallard`,
         summary: `A duck! A typical duck! I've seen some lovely white mallards with bright yellow beaks but for some reason never kept the photos. I love seeing breeding pairs and a mother duck with a bunch of little ducklings.`,
@@ -776,7 +776,7 @@ const birddata = [
         imageCount: 8,
         date: `03/01/2026`,
         location: `Thurstaston`,
-        whatStatus: `updated`,
+        whatStatus: ``,
     }, {
         name: `Blue Tit`,
         summary: `An absolutely cutie pie of a bird. Apparently the males with the bluest heads are the most likely to get the females. The word tit used to mean small thing which is why so many birds are called tits. They sync up their laying of eggs with the caterpillar season so if you see one with a caterpillar, you may be able to see it fly back to the nest.`,
@@ -861,7 +861,7 @@ const birddata = [
         imageCount: 4,
         date: `20/11/2026`,
         location: `Thurstaston`,
-        whatStatus: `new`,
+        whatStatus: ``,
     },
     {
         name: `Grey Plover`,
@@ -869,7 +869,7 @@ const birddata = [
         imageCount: 2,
         date: `20/11/2026`,
         location: `Thurstaston`,
-        whatStatus: `new`,
+        whatStatus: `ew`,
     },
     {
         name: `Bar-tailed Godwit`,
@@ -877,6 +877,14 @@ const birddata = [
         imageCount: 2,
         date: `20/11/2026`,
         location: `Thurstaston`,
+        whatStatus: ``,
+    },
+    {
+        name: `Kingfisher`,
+        summary: `The blue blur at last! I went to Speke to see the Great Tailed Grackle and on the way back, I popped into Princes Park. I saw a blue blur, took out my camera admist the rain and got a photo of it bashing a fish. All this time spent travelling only to see it in Liverpool 20 minutes away...`,
+        imageCount: 3,
+        date: `30/11/2026`,
+        location: `Princes Park`,
         whatStatus: `new`,
     },
 
