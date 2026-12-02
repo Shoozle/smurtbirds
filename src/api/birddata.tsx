@@ -887,6 +887,14 @@ const birddata = [
         location: `Princes Park`,
         whatStatus: `new`,
     },
+    {
+        name: `Great-tailed Grackle`,
+        summary: `The third recorded sighting of this bird and it just so happens to be in Speke of all places. Probably came here via plane, haha. It has a wonderful sound that mimics other birds and this one is quite popular as it makes the call of a camera mechanical shutter. The tail is indeed great.`,
+        imageCount: 5,
+        date: `02/12/2026`,
+        location: `Speke and Garston Coastal Reserve`,
+        whatStatus: `new`,
+    },
 
 ]
 
