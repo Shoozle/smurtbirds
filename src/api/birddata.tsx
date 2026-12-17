@@ -33,7 +33,7 @@ const birddata = [
         imageCount: 6,
         date: `24/06/2026`,
         location: `Birkenhead Park`,
-        whatStatus: ``,
+        whatStatus: `updated`,
     }, {
         name: `Black-tailed Godwit`,
         summary: `Large wader that in Summer have brighter orange chests. Sadly my photo was taken in Winter which is when they are the most common in the UK and also means it looks a bit drab. That said, was happy to get a photo of it at Southport.`,
@@ -134,10 +134,10 @@ const birddata = [
     }, {
         name: `Coal Tit`,
         summary: `A surprisingly hard bird to find. I love their muted colours. Often I photograph a great tit hoping it's a coal tit, but sadly not. I was in Princes Park once and saw one flying about with some lovely trees with pink leaves in the background but there was too many kids around so I didn't get my camera out. Maybe next time!`,
-        imageCount: 1,
+        imageCount: 2,
         date: `10/05/2026`,
         location: `Wrexham`,
-        whatStatus: ``,
+        whatStatus: `updated`,
     }, {
         name: `Collared Dove`,
         summary: `One of many doves I have found and barely seen since. Glad I got this photo when I did. Originally from Asia. They are named after their strip along the neck resembling a collar.`,
@@ -426,10 +426,10 @@ const birddata = [
     }, {
         name: `Moorhen`,
         summary: `Very common in parks and a good bird to learn the name of to impress people. Weird feet.`,
-        imageCount: 3,
+        imageCount: 4,
         date: `10/01/2026`,
         location: `Liverpool to Leeds Canal`,
-        whatStatus: ``,
+        whatStatus: `updated`,
     }, {
         name: `Muscovy Duck`,
         summary: `Saw a breeding pair in Sheffield next to multiple other geese and ducks. When I told my friend about seeing them, he told me had them as pets back in America. They are lovely with short stubby legs, but they look happy.`,
@@ -446,11 +446,11 @@ const birddata = [
         whatStatus: ``,
     }, {
         name: `Nuthatch`,
-        summary: `I first saw one when I was leaving the same park back in December but it was cold and my camera was put away. I can't believe it took almost 7 months to get another chance. Noisy bird that sometimes sounds like a siren and I constantly hear them but never see them. They have an iconic pose but sadly I've not seen them pose like that yet.`,
-        imageCount: 3,
-        date: `29/06/2026`,
-        location: `Royden Park`,
-        whatStatus: ``,
+        summary: `I first saw one when I was leaving Royden Park back in December but it was cold and my camera was put away. I can't believe it took almost 7 months to get another chance. Noisy bird that sometimes sounds like a siren and I constantly hear them but never see them. They often pose with their head at a 90 degree angle.`,
+        imageCount: 5,
+        date: `17/12/2026`,
+        location: `Northwich`,
+        whatStatus: `updated`,
     }, {
         name: `Oystercatcher`,
         summary: `Cool name for a bird! I really like their bright orange beaks and red eyes. Have yet to see them catch an oyster but they do love to spend the majority of time poking away in sand on our coasts.`,
@@ -678,10 +678,10 @@ const birddata = [
     }, {
         name: `Treecreeper`,
         summary: `I love this egg shaped bird. It moves up a tree like a squirrel by hopping from the bottom to the very top before repeating the process again on another tree. Before I got my camera, I saw one in the Heswall Dales and wondered what the hell it was. So kudos to this bird for being an inspiration for me to get into this hobby.`,
-        imageCount: 1,
+        imageCount: 2,
         date: `31/01/2026`,
         location: `Bangor`,
-        whatStatus: ``,
+        whatStatus: `updated`,
     }, {
         name: `Tufted Duck`,
         summary: `A cute small duck. The males have a lovely hairdo but their eyes scare me a little. My first time seeing ducks mate was seeing a pair of these, and it scarred me for life. The female looks like she is being drowned, poor lass.`,
@@ -745,10 +745,10 @@ const birddata = [
     }, {
         name: `Woodpigeon`,
         summary: `There's something about the woodpigeon I like! It's like a pigeon that is dressed for a gala but too cheap to afford a nice suit. I love their twit twoo twoo twit calls. And they are often quite chunky looking which I also like. Big bird gotta eat!`,
-        imageCount: 5,
+        imageCount: 6,
         date: `29/04/2026`,
         location: `Thurstaston`,
-        whatStatus: ``,
+        whatStatus: `updated`,
     }, {
         name: `Wren`,
         summary: `An incredibly loud bird and especially for it's size. The human equivalent would be us making the sound of a foghorn. Difficult to spot these small brown birds but at least you can hear them.`,
@@ -773,10 +773,10 @@ const birddata = [
     }, {
         name: `Robin`,
         summary: `One of my favourite birds to photograph as they are frequently on branches at chest height. We associate them a lot with Winter but that's mostly because other birds quiet down or migrate, so they are the last few left singing. They are quite territorial which makes them fitting as Britain's unofficial national bird.`,
-        imageCount: 8,
+        imageCount: 9,
         date: `03/01/2026`,
         location: `Thurstaston`,
-        whatStatus: ``,
+        whatStatus: `updated`,
     }, {
         name: `Blue Tit`,
         summary: `An absolutely cutie pie of a bird. Apparently the males with the bluest heads are the most likely to get the females. The word tit used to mean small thing which is why so many birds are called tits. They sync up their laying of eggs with the caterpillar season so if you see one with a caterpillar, you may be able to see it fly back to the nest.`,
@@ -882,10 +882,10 @@ const birddata = [
     {
         name: `Kingfisher`,
         summary: `The blue blur at last! I went to Speke to see the Great Tailed Grackle and on the way back, I popped into Princes Park. I saw a blue blur, took out my camera admist the rain and got a photo of it bashing a fish. All this time spent travelling only to see it in Liverpool 20 minutes away...`,
-        imageCount: 3,
+        imageCount: 4,
         date: `30/11/2026`,
         location: `Princes Park`,
-        whatStatus: `new`,
+        whatStatus: `updated`,
     },
     {
         name: `Great-tailed Grackle`,
@@ -893,6 +893,38 @@ const birddata = [
         imageCount: 5,
         date: `02/12/2026`,
         location: `Speke and Garston Coastal Reserve`,
+        whatStatus: ``,
+    },
+    {
+        name: `Raven`,
+        summary: `I bloody hope this is a Raven. It sounded like one. Merlin recognised it as one. But it still looks like a crow to me! `,
+        imageCount: 3,
+        date: `17/12/2026`,
+        location: `Northwich`,
+        whatStatus: `new`,
+    },
+    {
+        name: `Stock Dove`,
+        summary: `Seeing this trio on top of a ruined tree was somehow cute. I thought they looked silhouetted and were just Woodpigeons, but they lack the white and have the dark eyes so I believe these are Stock Doves! I hope.`,
+        imageCount: 1,
+        date: `17/12/2026`,
+        location: `Northwich`,
+        whatStatus: `new`,
+    },
+    {
+        name: `Grey Wagtail`,
+        summary: `Despite there being a lot of yellow, this one is named Grey because the Yellow Wagtail already exists and is even more yellow-y. I found this as I was attempting to stalk a Kingfisher, so to get this instead was a neat bonus. The sun had just hidden at this point sadly.`,
+        imageCount: 1,
+        date: `17/12/2026`,
+        location: `Northwich`,
+        whatStatus: `new`,
+    },
+    {
+        name: `Mistle Thrush`,
+        summary: `Before I even got into the nature area, I heard a weird bird call on the road near Aldi while I was listening to a podcast. I used the Merlin app and it picked it up as a Mistle Thrush. Something I have probably seen many times but always mistook it for a Song Thrush. Only listening to the call helped me recognise it correctly`,
+        imageCount: 1,
+        date: `17/12/2026`,
+        location: `Northwich`,
         whatStatus: `new`,
     },
 
