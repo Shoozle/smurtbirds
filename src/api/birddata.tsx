@@ -90,11 +90,11 @@ const birddata = [
         whatStatus: ``,
     }, {
         name: `Buzzard`,
-        summary: `Huge bird I mostly see in the air far away. In 2025, I was very lucky to get a photo of one that landed nearby and spoke to an old man about it who asked me if I worked for Naturewatch and said it was a Peregrine Falcon. Wrexham was quite disappointing bird wise as I got lost easily so glad I got this photo.`,
-        imageCount: 3,
-        date: `10/05/2026`,
-        location: `Wrexham`,
-        whatStatus: ``,
+        summary: `Huge bird I mostly see in the air far away. In 2025, I was very lucky to get a photo of one that landed nearby and spoke to an old man about it who asked me if I worked for Naturewatch and said it was a Peregrine Falcon. I've become quite familiar with the Buzzard at Bidston Moss as I often see it perched on the same spots in an area I can't access legally.`,
+        imageCount: 4,
+        date: `18/12/2026`,
+        location: `Bidston Moss`,
+        whatStatus: `updated`,
     }, {
         name: `Canada Goose`,
         summary: `Honk! Accidentally disturbed a nest on a very tiny almost inaccessible island when I was in Wigan but I quickly left em alone. Since then I have seen goslings everywhere and maybe now, I have come to like these birds, sorta. I love how happy the goslings appear and yet the parents look aggressive and miserable.`,
@@ -277,10 +277,10 @@ const birddata = [
     }, {
         name: `Great Spotted Woodpecker`,
         summary: `Often heard but rarely seen! First photo I took of it, it was obscured by leaves but I remember seeing the lovely flash of red before me as it flew past. Also got a photo of it feeding chicks in a nest which I waited 20 minutes to get. People must've thought I was a madman.`,
-        imageCount: 3,
+        imageCount: 4,
         date: `24/05/2026`,
         location: `Royden Park`,
-        whatStatus: ``,
+        whatStatus: `updated`,
     }, {
         name: `Great Tit`,
         summary: `A Great Small Thing is what the name translates as. The males have a 'tie' going down their chest whereas the females have a very thin line. The thicker the tie, the more attractive to females, apparently...`,
@@ -925,6 +925,14 @@ const birddata = [
         imageCount: 1,
         date: `17/12/2026`,
         location: `Northwich`,
+        whatStatus: `new`,
+    },
+    {
+        name: `Bullfinch`,
+        summary: `It took multiple attempts to get a photo at Bidston Moss but it's my fault for not taking photos of them when I was at Silverdale. How foolish of me. The ones at Silverdale were a lot more social as they didn't fly off unlike the annoying birds in Birkenhead. Hidden behind twigs so it's quite blurry. But whatever!`,
+        imageCount: 1,
+        date: `18/12/2026`,
+        location: `Bidston Moss`,
         whatStatus: `new`,
     },
 
