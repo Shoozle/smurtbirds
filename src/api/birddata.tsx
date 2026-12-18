@@ -921,7 +921,7 @@ const birddata = [
     },
     {
         name: `Mistle Thrush`,
-        summary: `Before I even got into the nature area, I heard a weird bird call on the road near Aldi while I was listening to a podcast. I used the Merlin app and it picked it up as a Mistle Thrush. Something I have probably seen many times but always mistook it for a Song Thrush. Only listening to the call helped me recognise it correctly`,
+        summary: `Before I even got into the nature area, I heard a weird bird call on the road near Aldi while I was listening to a podcast. I used the Merlin app and it picked it up as a Mistle Thrush. Something I have probably seen many times but always mistook it for a Song Thrush. Only listening to the call helped me recognise it correctly.`,
         imageCount: 1,
         date: `17/12/2026`,
         location: `Northwich`,
