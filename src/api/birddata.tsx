@@ -33,7 +33,7 @@ const birddata = [
         imageCount: 6,
         date: `24/06/2026`,
         location: `Birkenhead Park`,
-        whatStatus: `updated`,
+        whatStatus: ``,
     }, {
         name: `Black-tailed Godwit`,
         summary: `Large wader that in Summer have brighter orange chests. Sadly my photo was taken in Winter which is when they are the most common in the UK and also means it looks a bit drab. That said, was happy to get a photo of it at Southport.`,
@@ -94,7 +94,7 @@ const birddata = [
         imageCount: 4,
         date: `18/12/2026`,
         location: `Bidston Moss`,
-        whatStatus: `updated`,
+        whatStatus: ``,
     }, {
         name: `Canada Goose`,
         summary: `Honk! Accidentally disturbed a nest on a very tiny almost inaccessible island when I was in Wigan but I quickly left em alone. Since then I have seen goslings everywhere and maybe now, I have come to like these birds, sorta. I love how happy the goslings appear and yet the parents look aggressive and miserable.`,
@@ -137,7 +137,7 @@ const birddata = [
         imageCount: 2,
         date: `10/05/2026`,
         location: `Wrexham`,
-        whatStatus: `updated`,
+        whatStatus: ``,
     }, {
         name: `Collared Dove`,
         summary: `One of many doves I have found and barely seen since. Glad I got this photo when I did. Originally from Asia. They are named after their strip along the neck resembling a collar.`,
@@ -280,7 +280,7 @@ const birddata = [
         imageCount: 4,
         date: `24/05/2026`,
         location: `Royden Park`,
-        whatStatus: `updated`,
+        whatStatus: ``,
     }, {
         name: `Great Tit`,
         summary: `A Great Small Thing is what the name translates as. The males have a 'tie' going down their chest whereas the females have a very thin line. The thicker the tie, the more attractive to females, apparently...`,
@@ -429,7 +429,7 @@ const birddata = [
         imageCount: 4,
         date: `10/01/2026`,
         location: `Liverpool to Leeds Canal`,
-        whatStatus: `updated`,
+        whatStatus: ``,
     }, {
         name: `Muscovy Duck`,
         summary: `Saw a breeding pair in Sheffield next to multiple other geese and ducks. When I told my friend about seeing them, he told me had them as pets back in America. They are lovely with short stubby legs, but they look happy.`,
@@ -450,7 +450,7 @@ const birddata = [
         imageCount: 5,
         date: `17/12/2026`,
         location: `Northwich`,
-        whatStatus: `updated`,
+        whatStatus: ``,
     }, {
         name: `Oystercatcher`,
         summary: `Cool name for a bird! I really like their bright orange beaks and red eyes. Have yet to see them catch an oyster but they do love to spend the majority of time poking away in sand on our coasts.`,
@@ -681,7 +681,7 @@ const birddata = [
         imageCount: 2,
         date: `31/01/2026`,
         location: `Bangor`,
-        whatStatus: `updated`,
+        whatStatus: ``,
     }, {
         name: `Tufted Duck`,
         summary: `A cute small duck. The males have a lovely hairdo but their eyes scare me a little. My first time seeing ducks mate was seeing a pair of these, and it scarred me for life. The female looks like she is being drowned, poor lass.`,
@@ -748,7 +748,7 @@ const birddata = [
         imageCount: 6,
         date: `29/04/2026`,
         location: `Thurstaston`,
-        whatStatus: `updated`,
+        whatStatus: ``,
     }, {
         name: `Wren`,
         summary: `An incredibly loud bird and especially for it's size. The human equivalent would be us making the sound of a foghorn. Difficult to spot these small brown birds but at least you can hear them.`,
@@ -776,7 +776,7 @@ const birddata = [
         imageCount: 9,
         date: `03/01/2026`,
         location: `Thurstaston`,
-        whatStatus: `updated`,
+        whatStatus: ``,
     }, {
         name: `Blue Tit`,
         summary: `An absolutely cutie pie of a bird. Apparently the males with the bluest heads are the most likely to get the females. The word tit used to mean small thing which is why so many birds are called tits. They sync up their laying of eggs with the caterpillar season so if you see one with a caterpillar, you may be able to see it fly back to the nest.`,
@@ -885,7 +885,7 @@ const birddata = [
         imageCount: 4,
         date: `30/11/2026`,
         location: `Princes Park`,
-        whatStatus: `updated`,
+        whatStatus: ``,
     },
     {
         name: `Great-tailed Grackle`,
@@ -901,7 +901,7 @@ const birddata = [
         imageCount: 3,
         date: `17/12/2026`,
         location: `Northwich`,
-        whatStatus: `new`,
+        whatStatus: ``,
     },
     {
         name: `Stock Dove`,
@@ -909,7 +909,7 @@ const birddata = [
         imageCount: 1,
         date: `17/12/2026`,
         location: `Northwich`,
-        whatStatus: `new`,
+        whatStatus: `ew`,
     },
     {
         name: `Grey Wagtail`,
@@ -917,7 +917,7 @@ const birddata = [
         imageCount: 1,
         date: `17/12/2026`,
         location: `Northwich`,
-        whatStatus: `new`,
+        whatStatus: ``,
     },
     {
         name: `Mistle Thrush`,
@@ -925,7 +925,7 @@ const birddata = [
         imageCount: 1,
         date: `17/12/2026`,
         location: `Northwich`,
-        whatStatus: `new`,
+        whatStatus: ``,
     },
     {
         name: `Bullfinch`,
@@ -933,7 +933,7 @@ const birddata = [
         imageCount: 1,
         date: `18/12/2026`,
         location: `Bidston Moss`,
-        whatStatus: `new`,
+        whatStatus: ``,
     },
 
 ]
